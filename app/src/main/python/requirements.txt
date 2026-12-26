@@ -1,0 +1,2 @@
+# Pure-Python / stdlib compatible dependencies for Chaquopy (Android API 29+)
+# Avoid desktop-only packages (tkinter, pystray, win32api)

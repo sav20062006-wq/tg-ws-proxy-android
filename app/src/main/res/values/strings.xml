@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TG WS Proxy</string>
+    <string name="status_stopped">Остановлен</string>
+    <string name="status_running">Работает</string>
+    <string name="btn_start">Запустить</string>
+    <string name="btn_stop">Остановить</string>
+    <string name="btn_connect_tg">Подключить в Telegram</string>
+    <string name="btn_battery_opt">Отключить оптимизацию батареи</string>
+    <string name="opt_dpi_frag">Усиленный обход DPI (фрагментация)</string>
+    <string name="opt_doh">Встроенный DoH (1.1.1.1)</string>
+    <string name="opt_autostart">Автозапуск при включении телефона</string>
+    <string name="label_log">Технический мини-лог</string>
+    <string name="note_tg_transport">Примечание: tg://socks открывает SOCKS5; для жёсткого ТСПУ может потребоваться MTProto/WS-транспорт.</string>
+</resources>
